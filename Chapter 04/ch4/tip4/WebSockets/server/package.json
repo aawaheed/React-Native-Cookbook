@@ -10,6 +10,6 @@
   "author": "Crysfel Villa",
   "license": "MIT",
   "dependencies": {
-    "ws": "^1.1.1"
+    "ws": "^8.23.1"
   }
 }
